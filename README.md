@@ -1,4 +1,9 @@
-# An 88-byte Jelly classifier for MNIST
+# Jelly classifiers for MNIST
+
+- [150 bytes, 97.68% on the official test set](150/README.md)
+- [88 bytes, 95.43% on the official test set](mnist88.jelly)
+
+## An 88-byte Jelly classifier for MNIST
 
 The complete inference file, `mnist88.jelly`, scored **9,543 out of 10,000 (95.43%)** using the original Jelly interpreter. It takes one 28 × 28 array of unsigned pixel intensities and returns the index of the highest-scoring digit as a one-item list. All feature extraction and all learned parameters fit inside the 88 bytes. Keep the file in its binary Jelly code page, without a trailing newline.
 
